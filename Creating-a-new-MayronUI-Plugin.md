@@ -6,7 +6,7 @@ In this guide, you will learn how to create a new MayronUI plugin, such as `MUI_
 
 Your `.toc` (table of contents) file should look something like this:
 
-```lua
+```toc
 ## Interface: 80100
 ## Title: |cff00ccffMUI|r <My Plugin>
 ## Dependencies: MUI_Core
@@ -94,7 +94,9 @@ print(myModule:IsEnabled());
 ```
 You can also import other MayronUI modules:
 
-        local timerBarsModule = MayronUI:ImportModule("TimerBarsModule");
+```lua
+local timerBarsModule = MayronUI:ImportModule("TimerBarsModule");
+```
 
 ## Step 4 (optional): Hooking your module onto another module:
 
