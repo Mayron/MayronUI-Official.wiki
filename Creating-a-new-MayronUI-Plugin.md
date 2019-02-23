@@ -170,3 +170,4 @@ end
 
 * Learn how to use the Objects framework (guide coming soon!)
 * Learn how to use the MayronUI Config framework (guide coming soon!)
+* Learn how to register update functions for your module (guide coming soon!)
