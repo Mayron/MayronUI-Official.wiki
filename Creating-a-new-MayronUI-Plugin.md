@@ -1,4 +1,4 @@
-## Learn how to create a new MayronUI Plugin using the MayronUI engine
+## Learn how to create a new MayronUI Plugin
 
 In this guide, you will learn how to create a new MayronUI plugin, such as `MUI_TimerBars`. MayronUI plugins are AddOns that have a dependency on `MUI_Core` and are registered as modules with the engine. Once a module is registered, you receive a module class that inherits special functions which are automatically called during MayronUI AddOn events.
 
