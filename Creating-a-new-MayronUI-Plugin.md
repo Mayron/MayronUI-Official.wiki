@@ -81,7 +81,7 @@ Then `IsInitializedOnDemand()` will return true and it is up to the user to manu
 
 ## Step 3 (optional): Importing other Modules
 
-You should not try to call your class functions directly. Instead you usually create an instance of the class first, but in the case on modules you import them (because MayronUI has already created an instance in the `MUI_Core.lua` code:
+You should not try to call your class functions directly. Instead you usually create an instance of the class first, but in the case on modules you import them (because MayronUI has already created an instance inside the `MUI_Core.lua` code):
 
 ```lua
 local myModule = MayronUI:ImportModule("MyModuleKey");
