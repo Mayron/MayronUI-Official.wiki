@@ -27,8 +27,6 @@ To ensure that your plugin loads once the MayronUI engine has started (including
 -- returns the Toolkit, database, event manager, GUI Builder, Objects library, Locales
 local tk, db, em, gui, obj, L = MayronUI:GetCoreComponents();
 
--- Register and Import Modules -----------
-
 -- "MyModuleKey" is the registration key (needed for importing)
 --"My Module Name" is the human friendly module name which is shown on the config menu
 local C_MyModuleClass = MayronUI:RegisterModule("MyModuleKey", "My Module Name");
